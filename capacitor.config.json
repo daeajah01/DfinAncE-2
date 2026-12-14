@@ -1,0 +1,8 @@
+{
+  "appId": "com.daeajah01.dfinance",
+  "appName": "DfinAncE",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#080c13"
+  }
+}
