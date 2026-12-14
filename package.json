@@ -1,0 +1,16 @@
+{
+  "name": "dfinance",
+  "version": "1.0.0",
+  "description": "DfinAncE — Personal Finance Manager",
+  "scripts": {
+    "build": "echo 'Static web ready in www/'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
